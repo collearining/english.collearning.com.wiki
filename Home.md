@@ -11,8 +11,6 @@ This website is based on Boston theme.
 line 5:remove red background in menu bar
         <nav id="navigation" class="navbar navbar-default remove-left-red" role="navigation">
 line 14: change logo
-        {{! Change your logo or name here }}
-        {{!<a class="navbar-brand" href="/"><strong>Bos</strong>ton</a>}}
         <a class="navbar-brand" href="/">English Academy</a>
 
 3. ./index.hbs
