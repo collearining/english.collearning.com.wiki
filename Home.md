@@ -6,17 +6,21 @@ This website is based on Boston theme.
 
 1. copy full-slide10.jpg into "/var/www/ghost/content/themes/boston/assets/images/content"
 
+
 2. ./patials/menu.hbs
 
 line 5:remove red background in menu bar
         <nav id="navigation" class="navbar navbar-default remove-left-red" role="navigation">
+
 line 14: change logo
         <a class="navbar-brand" href="/">English Academy</a>
+
 
 3. ./index.hbs
 
 line 15: use slogan type header
         {{> header-slogan}}
+
 
 4. ./partials/header-slogan.hbs
 line 5: change slogan
@@ -34,6 +38,7 @@ line 38: add new picture
                 {{!<img src="/assets/images/content/full-slider9.jpg" alt="preview">}}
                 <img src="/assets/images/content/full-slider10.jpg" alt="preview">
 
+
 5../partials/footer.hbs
 
 line 3: reduce padding
@@ -46,8 +51,10 @@ line 85:compnay name
         {{!<p class="copy">Copyright © 2014 CreateIT</p>>}}
         <p class="copy">2015©collearning. All right reserved.</p> 
 
+
 5. update font awesome(./assets/awesome) into version 4.3.0 to use the latest icons
    replace font-awesome.less in ./assets/less with the latest file
+
 
 6. ./assets/css/style.css
 
@@ -73,5 +80,4 @@ line 7667:change font-size
 5. default.hbs
 
 line 42: delete line
-
   <a href="#top" id="toTop" class="btn-scroll"><i class="fa fa-chevron-up"></i><span class="sr-only">Back to top</span></a>
