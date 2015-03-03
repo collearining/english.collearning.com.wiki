@@ -59,7 +59,28 @@ line 85:
         {{!<p class="copy">Copyright © 2014 CreateIT</p>>}}
         <p class="copy">2015©collearning. All right reserved.</p> 
 
+5. update font awesome(./assets/awesome) into version 4.3.0 to use the lates icons
+   replace font-awesome.less in ./assets/less with the latest file
+
 6. ./assets/css/style.css
 
-line 7667 :
+line 5982: version update
+  src: url('../awesome/fonts/fontawesome-webfont.eot?v=4.3.0');
+  src: url('../awesome/fonts/fontawesome-webfont.eot?#iefix&v=4.3.0') format('embedded-opentype'), url('../awesome/fonts/fontawesome-webfont.woff?v=4.3.0') format('woff'), url('../awesome/fonts/fontawesome-webfont.ttf?v=4.3.0') format('truetype'), url('../awesome/fonts/fontawesome-webfont.svg?v=4.3.0#fontawesomeregular') format('svg');
+
+line 7312: add some icons
+.fa-send:before,
+.fa-paper-plane:before {
+  content: "\f1d8";
+}
+
+
+line 7667:
   font-size: 18px; (orginal px : 48)
+
+5. default.hbs
+
+line 42:
+{{!
+<a href="#top" id="toTop" class="btn-scroll"><i class="fa fa-chevron-up"></i><span class="sr-only">Back to top</span></a>
+}}
